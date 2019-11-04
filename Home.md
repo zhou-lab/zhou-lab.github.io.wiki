@@ -1,3 +1,10 @@
+# setup, you need updated ruby on a mac (the default ruby is antequated)
+```
+brew install ruby
+gem install --user-install bundler jekyll
+bundle install
+```
+
 # Local test
 ```
 docker run -ti --entrypoint=/bin/sh -p 4000:4000 --name beautiful-jekyll -v "$PWD":/srv/jekyll beautiful-jekyll
